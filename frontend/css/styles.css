@@ -1,0 +1,178 @@
+/* -------------------------------------------------
+   Global
+-------------------------------------------------- */
+
+body {
+    background-color: #f5f7fa;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #212529;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* -------------------------------------------------
+   Navbar
+-------------------------------------------------- */
+
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+
+/* -------------------------------------------------
+   Cards
+-------------------------------------------------- */
+
+.card {
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e6e6e6;
+    font-weight: 600;
+}
+
+
+/* Dashboard metric cards */
+
+.card-metric {
+    cursor: default;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card-metric:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+
+/* -------------------------------------------------
+   Tables
+-------------------------------------------------- */
+
+.table thead th {
+    background-color: #f1f3f5;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+
+/* Action buttons inside table */
+
+.table-actions .btn {
+    padding: 3px 8px;
+    font-size: 0.8rem;
+}
+
+
+/* -------------------------------------------------
+   Badges (Stock Status)
+-------------------------------------------------- */
+
+.badge {
+    font-size: 0.75rem;
+    padding: 6px 8px;
+}
+
+.bg-success {
+    background-color: #2e7d32 !important;
+}
+
+.bg-warning {
+    background-color: #f9a825 !important;
+}
+
+.bg-danger {
+    background-color: #c62828 !important;
+}
+
+
+/* -------------------------------------------------
+   Forms
+-------------------------------------------------- */
+
+.form-label {
+    font-weight: 500;
+}
+
+.form-control,
+.form-select {
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    box-shadow: none;
+    border-color: #000;
+}
+
+
+/* -------------------------------------------------
+   Buttons
+-------------------------------------------------- */
+
+.btn {
+    border-radius: 6px;
+}
+
+.btn-primary {
+    background-color: #000;
+    border-color: #000;
+}
+
+.btn-primary:hover {
+    background-color: #222;
+    border-color: #222;
+}
+
+
+/* -------------------------------------------------
+   Low Stock Alerts
+-------------------------------------------------- */
+
+.list-group-item {
+    border: none;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+
+/* -------------------------------------------------
+   Utility
+-------------------------------------------------- */
+
+.text-muted {
+    font-size: 0.9rem;
+}
+
+
+/* -------------------------------------------------
+   Responsive Tweaks
+-------------------------------------------------- */
+
+@media (max-width: 768px) {
+    .card-metric h3 {
+        font-size: 1.4rem;
+    }
+    .table-actions .btn {
+        margin-bottom: 3px;
+    }
+}
